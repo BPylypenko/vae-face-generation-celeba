@@ -1,0 +1,55 @@
+# Ignore log files
+*.log
+
+# Ignore image files (e.g., JPG, PNG)
+*.jpg
+*.jpeg
+*.png
+*.gif
+*.bmp
+*.tiff
+*.webp
+
+# Ignore Python bytecode files
+__pycache__/
+*.pyc
+*.pyo
+
+# Ignore virtual environment directories
+venv/
+env/
+
+# Ignore Jupyter notebook checkpoints
+.ipynb_checkpoints/
+
+# Ignore temporary files
+*.swp
+*.swo
+
+# Ignore system files
+.DS_Store
+
+# Ignore IDE/editor configuration files
+.idea/
+.vscode/
+.*/
+
+# Ignore model checkpoints and related files
+*.h5
+*.keras
+
+# CommonCrawl files
+*.paths  
+
+# Ignore other files
+*.json
+*.csv
+*.txt
+*.parquet
+*.pickle
+*.pkl
+*.zip
+*.tar
+
+# Track requirements.txt files
+!*requirements.txt
