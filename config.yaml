@@ -3,16 +3,14 @@
 # =========================
 experiment:
   name: vae_64x64_mse_residual
-  description: "VAE with residual blocks, L1 reconstruction, beta-VAE"
+  description: "beta-VAE"
   seed: 42
 
 # =========================
 # Dataset
 # =========================
 data:
-  dataset_name: celeba
   image_size: 64
-  channels: 3
   batch_size: 128
   num_workers: 4
 
@@ -22,40 +20,16 @@ data:
 model:
   latent_dim: 256
   beta: 2
-  # free_bits: 0.0
-  # kl_weight: 1.0
-
-#   encoder:
-#     base_channels: 32
-#     activation: leaky_relu   # relu | leaky_relu | prelu | gelu | selu
-#     dropout: 0.0
-#     use_residual: true
-
-#   decoder:
-#     base_channels: 32
-#     activation: leaky_relu
-#     output_activation: sigmoid   # sigmoid | tanh
-#     use_residual: true
 
 # =========================
 # Training
 # =========================
 training:
-  epochs: 2
-  # start_epoch: 1
+  epochs: 10
   gradient_clip: 10.0
-  # kl_annealing:
-  #   enabled: false
-  #   type: linear
-  #   start_beta: 0.0
-  #   end_beta: 2
-  #   warmup_epochs: 10
 
 # =========================
 # Logging & Checkpoints
 # =========================
 logging:
-  log_interval: 100
-  save_every: 1
-  output_dir: models/latent_dim_mse_residual_beta_{BETA}_dim_{LATENT_DIMS}
-  save_reconstructions: true
+  output_dir: models/vae_mse_beta_1_dim_256_epochs_10
